@@ -1,3 +1,4 @@
+
 //========================
 // clock
 //========================
@@ -92,3 +93,4 @@ function updateDashboard() {
 // Refresh table on every search input; initialize dashboard on page load.
 document.getElementById("rover-search").addEventListener("input", renderFleet);
 window.addEventListener("load", updateDashboard);
+
